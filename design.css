@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Inder&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:wght@200..1000&family=Playwrite+DE+SAS:wght@100..400&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-image: url(/photo/lucerne-open-living_avenir-scaled.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-attachment: fixed;
+}
+.navigation{
+    width: 100%;
+    height: 13vh;
+    background-color: #578304;
+    background-attachment: fixed;
+}
+.navigation .left .logo{
+    text-transform: uppercase;
+    width: 30%;
+    font-weight: 800;
+    font-size: 28px;
+    padding-left: 30px;
+    padding-top: 20px;
+    color: #ffffff;
+    font-family: "Playwrite DE SAS", cursive;
+    font-optical-sizing: auto;
+}
+.navigation .right{
+    width: 70%;
+    display: flex;
+    padding-left: 260px;
+    justify-content: right;
+    a{
+        text-decoration: none;
+        color: #ffffff;
+    }
+}
+.navigation  .right .active {
+  color: brown;
+}
+    
+.content .caption{
+    padding-left: 150px;
+    padding-top: 40px;
+    font-size: 70px;
+    color: #e6e6e6;
+}
+
+.contents{
+    background-color: #D2C0B2;
+}
+.contents .head{
+    padding: 30px;
+    text-align: center;
+    color: #3D2414;
+}
+.contents .decription{
+    padding: 50px;
+    text-align: center;
+}
+.trending{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:center;
+    padding: 0 15px;
+}
+.trending .trending-item{
+    height: auto;
+    margin: 10px;
+    cursor: pointer;
+}
+
+.foot{
+    height: 18vh;
+    background-color: #578304;
+    color: #ffffff;
+    padding-bottom: 0%;
+    margin-bottom: 0%;
+    h2{
+        text-align: center;
+    }
+}
+.foot .logo{
+    text-transform: uppercase;
+    width: 40%;
+    font-weight: 800;
+    font-size: 28px;
+    padding-left: 30px;
+    padding-top: 2px;
+    color: #ffffff;
+    font-family: "Playwrite DE SAS", cursive;
+    font-optical-sizing: auto;
+    float: left;
+}
+.foot .icon{
+    justify-content: space-around;
+    gap: 10rem;
+
+}
+.foot .copyright{
+    text-align: center;
+}
